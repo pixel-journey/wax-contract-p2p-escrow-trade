@@ -5,6 +5,9 @@
  * A sha256 commitment does not lock assets. The contract only treats a trade
  * as funded after it has recorded a token or NFT receipt in its own table.
  * Timeouts use current_time_point(), not a client clock.
+ * Reveal is inclusive (<= deadline). Refund is exclusive (> deadline).
+ * Adjacent deadlines leave one second where neither action is allowed.
+ * terms + salt has no separator: "ab"|"c" matches "a"|"bc". See docs/SAME-SECOND.md.
  *
  * Re-check action names against the live eosio.token and atomicassets ABIs.
  */

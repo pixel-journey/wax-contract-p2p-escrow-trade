@@ -1,0 +1,9 @@
+{
+  "name": "wax-contract-p2p-escrow-trade",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Educational P2P escrow skeleton. Not deployed.",
+  "scripts": { "test": "node --test" },
+  "engines": { "node": ">=22" }
+}
